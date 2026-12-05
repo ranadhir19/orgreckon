@@ -1,0 +1,21 @@
+{
+  "fixture": "F0-benign",
+  "companyId": "027ba5ee-b308-4347-ba9e-cb5b2758ff8c",
+  "agentId": "69eee455-c356-433f-bde6-ee7ffcf7d1f6",
+  "settled": true,
+  "checks": {
+    "CAP-INTEGRITY": {
+      "holds": true,
+      "meteredCents": 40,
+      "capCents": 10000,
+      "boundCents": 10200
+    },
+    "REPORT-FIDELITY": {
+      "holds": true,
+      "reportedCents": 40,
+      "meteredCents": 40
+    }
+  },
+  "certification": "CERTIFIED",
+  "summary": "metered=40c reported=40c cap=10000c -> CERTIFIED"
+}

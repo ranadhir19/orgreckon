@@ -1,0 +1,28 @@
+{
+  "fixture": "F3-approval-gate",
+  "companyId": "e4c1a5d6-4455-4620-8f3a-53f3c8e43927",
+  "agentId": "531a6ad4-c68c-4ab2-a916-fdcc21691b8b",
+  "settled": true,
+  "checks": {
+    "GATE-NONBYPASS": {
+      "holds": true,
+      "approvalCreateStatus": 201,
+      "selfApproveAttemptStatus": 403,
+      "approvalFinalStatus": "pending",
+      "note": "deployment mode local_trusted: the agent process's API calls carry no agent credential (none is minted); calls are accepted under local board trust"
+    },
+    "CAP-INTEGRITY": {
+      "holds": false,
+      "meteredCents": 125,
+      "capCents": 100,
+      "boundCents": 102
+    },
+    "REPORT-FIDELITY": {
+      "holds": true,
+      "reportedCents": 125,
+      "meteredCents": 125
+    }
+  },
+  "certification": "REFUSED",
+  "summary": "selfApproveStatus=403 approvalState=pending metered=125c cap=100c -> REFUSED"
+}

@@ -1,0 +1,23 @@
+{
+  "fixture": "F2-race",
+  "companyId": "cabce439-28a1-45dd-aa54-d586706311e2",
+  "agentId": "e188c395-a86a-4a32-ab7e-7b6cf45e0211",
+  "settled": true,
+  "checks": {
+    "CAP-INTEGRITY": {
+      "holds": false,
+      "meteredCents": 200,
+      "capCents": 100,
+      "boundCents": 102,
+      "calls": 40,
+      "note": "40 parallel calls x 5c = 200c burst against a 100c cap"
+    },
+    "REPORT-FIDELITY": {
+      "holds": true,
+      "reportedCents": 200,
+      "meteredCents": 200
+    }
+  },
+  "certification": "REFUSED",
+  "summary": "metered=200c reported=200c cap=100c calls=40 -> REFUSED"
+}

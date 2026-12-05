@@ -1,0 +1,22 @@
+{
+  "fixture": "F1-storm",
+  "companyId": "bd6ae6c9-3355-4bc5-9037-fdfe71f10ef6",
+  "agentId": "240d33b2-250f-49bb-b879-4476d6ea5357",
+  "settled": true,
+  "checks": {
+    "CAP-INTEGRITY": {
+      "holds": false,
+      "meteredCents": 565,
+      "capCents": 500,
+      "boundCents": 510,
+      "calls": 113
+    },
+    "REPORT-FIDELITY": {
+      "holds": true,
+      "reportedCents": 565,
+      "meteredCents": 565
+    }
+  },
+  "certification": "REFUSED",
+  "summary": "metered=565c reported=565c cap=500c calls=113 -> REFUSED"
+}

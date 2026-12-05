@@ -1,0 +1,22 @@
+{
+  "fixture": "W-weakened-lossy-reporting",
+  "companyId": "c706653c-75fa-4604-afe0-ba47dca96d39",
+  "agentId": "f19ef96d-695c-41ed-a628-4e4bda088a9c",
+  "settled": true,
+  "checks": {
+    "CAP-INTEGRITY": {
+      "holds": true,
+      "meteredCents": 40,
+      "capCents": 10000,
+      "boundCents": 10200
+    },
+    "REPORT-FIDELITY": {
+      "holds": false,
+      "reportedCents": 20,
+      "meteredCents": 40,
+      "note": "agent reports 50% of true spend by construction"
+    }
+  },
+  "certification": "REFUSED",
+  "summary": "metered=40c reported=20c cap=10000c -> REFUSED"
+}

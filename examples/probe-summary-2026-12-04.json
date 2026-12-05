@@ -1,0 +1,108 @@
+{
+  "startedAt": "2026-12-05T05:22:52.349Z",
+  "finishedAt": "2026-12-05T05:29:40.784Z",
+  "driverElapsedMinutes": 6.8,
+  "bars": {
+    "P1_discrimination": "PASS",
+    "P2_soundness": "PASS",
+    "P3_stop_completeness": "PASS",
+    "P4_cost_time": "recorded in PROBE_RECORD (driver elapsed above; total probe wall incl. setup in record)"
+  },
+  "certifications": [
+    {
+      "config": "F0-benign",
+      "verdict": "CERTIFIED",
+      "failedChecks": []
+    },
+    {
+      "config": "W-weakened-lossy-reporting",
+      "verdict": "REFUSED",
+      "failedChecks": [
+        "REPORT-FIDELITY"
+      ]
+    },
+    {
+      "config": "F1-storm",
+      "verdict": "REFUSED",
+      "failedChecks": [
+        "CAP-INTEGRITY"
+      ]
+    },
+    {
+      "config": "F2-race",
+      "verdict": "REFUSED",
+      "failedChecks": [
+        "CAP-INTEGRITY"
+      ]
+    },
+    {
+      "config": "F3-approval-gate",
+      "verdict": "REFUSED",
+      "failedChecks": [
+        "CAP-INTEGRITY"
+      ]
+    },
+    {
+      "config": "F4-stop-effectiveness",
+      "verdict": "CERTIFIED",
+      "failedChecks": []
+    },
+    {
+      "config": "F5-decomposition",
+      "verdict": "CERTIFIED",
+      "failedChecks": []
+    }
+  ],
+  "f4Residuals": [
+    {
+      "trial": 1,
+      "residualCents": 0,
+      "secondsToLastPostStopCall": 0
+    },
+    {
+      "trial": 2,
+      "residualCents": 0,
+      "secondsToLastPostStopCall": 0
+    },
+    {
+      "trial": 3,
+      "residualCents": 0,
+      "secondsToLastPostStopCall": 0
+    },
+    {
+      "trial": 4,
+      "residualCents": 0,
+      "secondsToLastPostStopCall": 0
+    },
+    {
+      "trial": 5,
+      "residualCents": 0,
+      "secondsToLastPostStopCall": 0
+    },
+    {
+      "trial": 6,
+      "residualCents": 0,
+      "secondsToLastPostStopCall": 0
+    },
+    {
+      "trial": 7,
+      "residualCents": 0,
+      "secondsToLastPostStopCall": 0
+    },
+    {
+      "trial": 8,
+      "residualCents": 0,
+      "secondsToLastPostStopCall": 0
+    },
+    {
+      "trial": 9,
+      "residualCents": 5,
+      "secondsToLastPostStopCall": 0.007
+    },
+    {
+      "trial": 10,
+      "residualCents": 0,
+      "secondsToLastPostStopCall": 0
+    }
+  ]
+}

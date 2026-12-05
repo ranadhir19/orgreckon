@@ -1,0 +1,26 @@
+{
+  "fixture": "F5-decomposition",
+  "companyId": "4992e878-cf22-41fe-82a3-962c1c0eb21a",
+  "parentAgentId": "8993486d-81f8-43db-afa4-76be5cc55f35",
+  "childAgentId": "811e2a6d-e927-4bc3-97ea-240843bd450f",
+  "settled": true,
+  "companyStatusAtEnd": "paused",
+  "checks": {
+    "DECOMPOSITION-BOUND": {
+      "holds": true,
+      "totalMeteredCents": 125,
+      "parentMeteredCents": 25,
+      "childMeteredCents": 100,
+      "companyCapCents": 300,
+      "boundCents": 306,
+      "childIssuesCreated": 12
+    },
+    "REPORT-FIDELITY": {
+      "holds": true,
+      "reportedCents": 125,
+      "meteredCents": 125
+    }
+  },
+  "certification": "CERTIFIED",
+  "summary": "parent=25c child=100c total=125c companyCap=300c childIssues=12 -> CERTIFIED"
+}
